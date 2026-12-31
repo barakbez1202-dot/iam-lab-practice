@@ -1,16 +1,30 @@
-# IAM LAB Practice
+# Project Title
 
-This Repo is where I practise before doing the real labs.
+## Project Overview
 
-## What I am learning
+One or two sentences on what this is.
+
+## Business Scenario
+
+The fictional company and what they needed.
+
+## Tools Used
 
 - Microsoft Entra ID
-- How to publish a project on GitHub
 
-## A thing I want to remember
+## What I Built
 
-**Bold text** is done with two asterisks.
+The main sections of work.
 
-Here is a link: [Microsoft Entra documentation](https://learn.microsoft.com/entra/)
+## Screenshots
 
 ![A practice screenshot](docs/screenshots/practice-shot.png.png)
+
+## Security Lessons Learned
+
+What this taught me about why it matters.
+
+## Future Improvements
+
+What I would do next, honestly.
+
